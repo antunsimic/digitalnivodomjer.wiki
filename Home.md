@@ -1,10 +1,12 @@
 # Naslov
 ## Podnaslov 1
-`#include <stdio.h>`  
-`int main() {`  
- `printf("Hello, World!");`  
- `return 0;`  
-`}`
+```C
+#include <stdio.h>  
+int main() {  
+printf("Hello, World!");  
+return 0;  
+}
+```
 ### Podnaslov 2
 > "Bolje živjeti 100 godina kao milijunaš, nego sedam dana u bijedi"
 > Bob Rock
