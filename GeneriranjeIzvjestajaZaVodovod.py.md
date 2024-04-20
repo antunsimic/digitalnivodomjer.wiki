@@ -8,7 +8,7 @@ Program je dizajniran za automatsko generiranje izvještaja o potrošnji vode po
 2. **Dohvat najnovijeg razdoblja obračuna**: Iz tablice `Obracun` dohvaća se najnovije razdoblje obračuna potrošnje.
 3. **Generiranje izvještaja po zgradama**:
    - Za svaku zgradu unutar baze podataka, program dohvaća i ispisuje detalje svih korisnika te zgrade koji su uključeni u najnovije razdoblje obračuna.
-   - Ispisuje se ID korisnika, šifra korisnika, šifra mjerne mjesta, ime i prezime, potrošnja hladne vode, potrošnja tople vode i razlika u potrošnji (pretpostavljeno nula u ovom primjeru).
+   - Ispisuje se ID korisnika, šifra korisnika, šifra mjernog mjesta, ime i prezime, potrošnja hladne vode, potrošnja tople vode i razlika u potrošnji.
 
 #### Detalji implementacije
 - **SQL upiti**: Koriste se za dohvat podataka iz baze. Prvo se dohvaća najnovije razdoblje, zatim se za svaku zgradu dohvaćaju podaci o korisnicima i njihovoj potrošnji.
