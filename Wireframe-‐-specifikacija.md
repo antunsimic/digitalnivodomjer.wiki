@@ -27,8 +27,6 @@
 ### Omogućavanje korisniku uvid u bazu podataka
 - gumb za download i sučelje za upload baze podataka (.db datoteka).
 
-### Registracija i prijava korisnika
-- odgovarajući gumbi
 
 ### strojno učenje za predviđanje potrošnje
 - ova funkcionalnost ne utječe na wireframe
