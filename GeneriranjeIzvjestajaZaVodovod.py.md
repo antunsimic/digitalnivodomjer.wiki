@@ -3,15 +3,6 @@
 #### Opis programa
 Program je dizajniran za automatsko generiranje izvještaja o potrošnji vode po zgradama iz baze podataka `vodomjeri.db`. Program čita najnovije podatke o potrošnji za svaku zgradu te ispisuje relevantne informacije o korisnicima i njihovoj potrošnji.
 
-#### Korištenje programa
-Za pokretanje ovog programa potrebno je koristiti sljedeću naredbu u terminalu:
-
-```
-python program.py
-```
-
-Program ne prihvaća nikakve argumente prilikom pokretanja, a u slučaju pokušaja pokretanja s argumentima, ispisat će se uputa za pravilno korištenje.
-
 #### Funkcionalnosti programa
 1. **Povezivanje s bazom podataka**: Program se povezuje s SQLite bazom podataka `vodomjeri.db`.
 2. **Dohvat najnovijeg razdoblja obračuna**: Iz tablice `Obracun` dohvaća se najnovije razdoblje obračuna potrošnje.
