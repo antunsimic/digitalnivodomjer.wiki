@@ -18,7 +18,7 @@
 ### vizualizaciju potrošnje kroz grafove
 - mogućnost filtriranja i sortiranja korisnika po mjesečnoj potrošnji
 - - svih korisnika unutar zgrade
-- - odabire se godina i mjesec
+- - odabire se godina, mjesec i zgrada
 - - rezultat: stupčasti graf
 - mogućnost uvida u godišnju potrošnju svakog korisnika
 - - odabire se godina, zgrada i korisnik
