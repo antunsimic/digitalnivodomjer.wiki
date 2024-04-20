@@ -3,7 +3,7 @@
 Program obrade podataka vodomjera započinje svoj rad sa skriptom [ApatorMaddalena.py](https://github.com/antunsimic/digitalnivodomjer/wiki/ApatorMaddalena.py). Iz datoteka koje generiraju uređaji za očitanje vodomjera program izvuče korisne podatke o potrošnji i unese ih za svaki vodomjer u bazu podataka. <br>
 Zatim je na redu izračunavanje potrošnje po korisniku, za što služi skripta `izracunObracuna.py`. <br>
 Nakon što su obračuni spremni, generiraju se izvješća. Postoje 2 tipa izvješća: namijenjeno zgradama, i namijenjeno Vodovodu. Za tu funkciju napravljene su dvije skripte: `Izvjesce_zgrade.py` i `GeneriranjeIzvjestajaZaVodovod.py`. <br>
-Paraleno, program nudi funkcionalnost unosa podataka o plaćanjima za uslugu očitanja, za što je napravljena skripta `bankovni_izvodi.py` koja unosi bitne podatke o svakoj uplati u bazu podataka,
+Paraleno, program nudi funkcionalnost unosa podataka o plaćanjima za uslugu očitanja, za što je napravljena skripta [bankovni_izvodi.py](https://github.com/antunsimic/digitalnivodomjer/wiki/bankovni_izvodi.py) koja unosi bitne podatke o svakoj uplati u bazu podataka,
 
 ## Ciljevi <br>
 Skripte za generiranje izvješća će se unaprijediti da izvješća izrađuju u user-friendly formatu (PDF i Excel datotekama) i automatski ih slati na propisane adrese e-pošte.
