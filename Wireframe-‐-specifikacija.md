@@ -16,11 +16,16 @@
 - mogućnost uploadanja .otp datoteka
 
 ### vizualizaciju potrošnje kroz grafove
-- mogućnost filtriranja i sortiranja korisnika po potrošnji
-- - unutar zgrade
-- - svih korisnika
-- mogućnost filtriranja i sortiranja zgrada po potrošnji
-- za svaku kategoriju potrošnje odabire se godina, i dobije graf po mjesecima
+- mogućnost filtriranja i sortiranja korisnika po mjesečnoj potrošnji
+- - svih korisnika unutar zgrade
+- - odabire se godina i mjesec
+- - rezultat: stupčasti graf
+- mogućnost uvida u godišnju potrošnju svakog korisnika
+- - odabire se godina, zgrada i korisnik
+- - rezulat: linijski graf kretanja potrošnje po mjesecima
 
-strojno učenje za predviđanje potrošnje: aplikacija predviđa buduću potrošnju vode na temelju povijesnih podataka.
+### Omogućavanje korisniku uvid u bazu podataka
+- gumb za download i sučelje za upload baze podataka (.db datoteka).
 
+### strojno učenje za predviđanje potrošnje
+- ova funkcionalnost ne utječe na wireframe
