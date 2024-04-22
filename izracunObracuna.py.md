@@ -1,5 +1,8 @@
 ### Dokumentacija za program za obračun potrošnje vode
 
+#### Zadužena osoba
+@KarloPaic
+
 #### Opis programa
 Program automatski obračunava potrošnju vode po korisniku za sve njegove vodomjere koristeći podatke iz baze `vodomjeri.db`. Koristi SQLite za upravljanje podacima i pripremu izvještaja o potrošnji po zadnjem dostupnom razdoblju.
 
