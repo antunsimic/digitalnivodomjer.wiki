@@ -1,5 +1,8 @@
 ### Dokumentacija za program za obradu bankovnih izvoda
 
+#### Zadužena osoba
+@DadoCres
+
 #### Opis programa
 Program je razvijen za automatiziranu obradu bankovnih izvoda spremljenih u formatu `.OTP`. Program čita datoteke iz zadanog direktorija, obrađuje ih i unosi relevantne podatke u bazu podataka `vodomjeri.db` pod tablicu `Uplata`.
 
