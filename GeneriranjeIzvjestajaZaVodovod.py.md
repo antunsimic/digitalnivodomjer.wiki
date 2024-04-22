@@ -1,5 +1,8 @@
 ### Dokumentacija za program koji generira izvještaje potrošnje vode za Vodovod
 
+#### Zadužena osoba
+@Rista55
+
 #### Opis programa
 Program je dizajniran za automatsko generiranje izvještaja o potrošnji vode po zgradama iz baze podataka `vodomjeri.db`. Program čita najnovije podatke o potrošnji za svaku zgradu te ispisuje relevantne informacije o korisnicima i njihovoj potrošnji.
 
