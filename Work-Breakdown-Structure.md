@@ -1,6 +1,6 @@
 WBS ovog projekta ima 2 grane: 
-1. prebacivanje i povezivanje baznih algoritama u web aplikaciju
-2. implementacija mogućnosti predviđanja buduće potrošnje strojnim učenjem
+1. prebacivanje i povezivanje baznih algoritama u web aplikaciju (zadužen: @KarloPaic)
+2. implementacija mogućnosti predviđanja buduće potrošnje strojnim učenjem (zadužena: @dorotea376)
 
 ![webapp_WBS_standalone](https://github.com/antunsimic/digitalnivodomjer/assets/95712724/ef46f8d1-0fa0-4f3f-9ccf-9a31df3d2bf2)
 
