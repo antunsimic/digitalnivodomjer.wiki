@@ -1,5 +1,8 @@
 ### Dokumentacija za program generiranja izvještaja za zgrade o potrošnji vode
 
+#### Zadužena osoba
+@luxon001
+
 #### Opis programa
 Program je dizajniran za generiranje detaljnih izvještaja o potrošnji vode za svaku zgradu, temeljeno na podacima iz baze podataka `vodomjeri.db`. Izvještaji uključuju podatke o svim stanarima zgrade te potrošnju vode za svaki vodomjer.
 
