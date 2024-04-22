@@ -1,5 +1,8 @@
 # funkcionalnosti web aplikacije:
 
+#### Zadužena osoba
+@DadoCres
+
 ### Učitavanje datoteka stanja vodomjera. 
 - mogućnost uploadanja .txt i .xls / .xlsx datoteka
 
