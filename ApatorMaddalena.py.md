@@ -1,5 +1,7 @@
 Dokumentacija za Python program za unos podataka očitanja vodomjera:
 
+zadužen: @fmartinkovic
+
 ### Opis programa
 Program je dizajniran za čitanje i obradu podataka iz .txt i .xlsx/.xls datoteka koje sadrže informacije o očitanjima vodomjera za različite zgrade. Podaci se zatim pohranjuju u SQLite bazu podataka `vodomjeri.db`. Program obrađuje podatke iz dvije vrste uređaja: Apator Metra i Maddalena.
 
