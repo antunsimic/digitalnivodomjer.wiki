@@ -1,3 +1,7 @@
+cargo doc --open  # Generates documentation and opens it in a browser
+cargo test       # Runs both your unit tests and doc-tests
+
+
 ### Task: Implement a Rust Function with Comprehensive Documentation and Testing
 
 **Objective:**
