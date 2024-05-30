@@ -1,4 +1,4 @@
-# Automatizacija toka rada
+### Automatizacija toka rada
 zadužen: @fmartinkovic
 #### Pojašnjenje
 Prilikom rada na projektu važno je potpuno se posvetiti njemu. Zato GitHub, u svrhu maksimizaranja učinkovitosti programera, nudi opsežne mogućnosti automatizacije repetitivnih jednostavnih zadataka. Jedan od takvih zadataka jest postavljanje zaduženih osoba prilikom izrade Pull request-a. Taj proces je u ovome projektu potpuno automatiziran pomoću GitHub Actions-a.
