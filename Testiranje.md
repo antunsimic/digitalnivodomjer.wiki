@@ -33,7 +33,7 @@ Ova stranica dokumentira testiranje Python programa koji koristi SQLite bazu pod
 * Opis: Ovaj test provjerava kako funkcija fetch_korisnici_data reagira kada se preda nepostojeći ID zgrade.
 * Očekivani rezultat: Očekuje se da će funkcija vratiti praznu listu jer ne postoje podaci za nepostojeći ID zgrade.
 
-### 6. Testiranje funkcije create_excel_file
+### 6. Testiranje funkcije _create_excel_file_
 
 * Test case: Provjera generiranja Excel datoteke
 * Opis: Ovaj test provjerava ispravnost generiranja Excel datoteke s podacima korisnika.
