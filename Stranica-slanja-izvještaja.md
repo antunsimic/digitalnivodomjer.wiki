@@ -1,4 +1,3 @@
-### Stranica za slanje emaila sa izvještajima
 
 ### Zadužene osobe
 @dutmar i @KarloPaic
