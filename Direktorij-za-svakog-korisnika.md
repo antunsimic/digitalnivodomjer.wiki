@@ -1,4 +1,3 @@
-### Direktorij za svakog korisnika
 
 ### Zadužena osoba
  @KarloPaic
